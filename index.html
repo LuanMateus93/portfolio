@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio - Luan Mateus Cenci Alchieri</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="#" class="logo">&lt;/&gt;</a>
+      <div class="nav-right">
+        <a href="#sobre">Sobre</a>
+        <a href="#stack">Stack</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+        <button class="theme-toggle" aria-label="Alternar tema">
+          <span class="toggle-thumb"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="hero">
+      <div class="hero-content">
+        <div class="hero-text">
+          <p class="greeting">Olá, eu sou</p>
+          <h1>Luan Mateus Cenci Alchieri</h1>
+          <p class="subtitle">Software Developer<span class="cursor">|</span></p>
+          <div class="hero-links">
+            <a href="https://github.com/LuanMateus93" target="_blank" rel="noopener"><i class="devicon-github-original"></i> GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/luan-mateus-cenci-alchieri/" target="_blank" rel="noopener"><i class="devicon-linkedin-plain"></i> LinkedIn ↗</a>
+            <a href="mailto:luancenci2017@gmail.com">&#9993; Email ↗</a>
+          </div>
+          <a href="#sobre" class="scroll-hint" aria-label="Rolar para baixo">↓</a>
+        </div>
+        <div class="hero-photo">
+          <img src="assets/foto.png" alt="Foto de Luan Mateus Cenci Alchieri">
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre">
+      <h2>Sobre</h2>
+      <div class="fade-up">
+        <p>
+          Sou estudante de Ciência da Computação e apaixonado por transformar ideias em soluções que gerem impacto real. Tenho perfil analítico e gosto de resolver problemas por meio da tecnologia, desenvolvendo soluções práticas, eficientes e que agreguem valor aos negócios.
+        </p>
+        <p>
+          Sou dedicado, organizado e orientado a resultados, valorizando a colaboração e a melhoria contínua. Busco atuar em projetos desafiadores onde eu possa contribuir com minhas habilidades técnicas, gerar impacto positivo e colaborar ativamente para o crescimento da equipe e o alcance dos objetivos da empresa.
+        </p>
+      </div>
+    </section>
+
+    <section id="stack">
+      <h2>Stack</h2>
+      <div class="stack-groups">
+        <div class="stack-group fade-up">
+          <p class="group-label">Frontend</p>
+          <div class="tags">
+            <span><i class="devicon-react-original"></i> React</span>
+            <span><i class="devicon-javascript-plain"></i> JavaScript</span>
+            <span><i class="devicon-nextjs-plain"></i> Next.js</span>
+            <span><i class="devicon-html5-plain"></i> HTML & CSS</span>
+          </div>
+        </div>
+        <div class="stack-group fade-up delay-1">
+          <p class="group-label">Backend</p>
+          <div class="tags">
+            <span><i class="devicon-nodejs-plain"></i> Node.js</span>
+            <span><i class="devicon-typescript-plain"></i> TypeScript</span>
+            <span><i class="devicon-python-plain"></i> Python</span>
+            <span><i class="devicon-fastapi-plain"></i> FastAPI</span>
+            <span><i class="devicon-php-plain"></i> PHP</span>
+            <span>REST APIs</span>
+          </div>
+        </div>
+        <div class="stack-group fade-up delay-2">
+          <p class="group-label">Ferramentas</p>
+          <div class="tags">
+            <span><i class="devicon-git-plain"></i> Git</span>
+            <span><i class="devicon-docker-plain"></i> Docker</span>
+            <span><i class="devicon-postgresql-plain"></i> PostgreSQL</span>
+            <span><i class="devicon-linux-plain"></i> Linux</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projetos">
+      <h2>Projetos</h2>
+      <div class="projects-grid">
+
+        <article class="project-card fade-up">
+          <div class="project-img">
+            <img src="assets/nexo-investing.png" alt="Nexo Investing">
+          </div>
+          <div class="project-body">
+            <span class="project-num">01</span>
+            <h3>Nexo Investing</h3>
+            <p>Plataforma full-stack de gestão de investimentos com análises automatizadas por IA. Permite cadastrar ativos, acompanhar cotações em tempo real e gerar análises fundamentalistas via LLM.</p>
+            <div class="tags">
+              <span>Next.js</span>
+              <span>FastAPI</span>
+              <span>PostgreSQL</span>
+              <span>TypeScript</span>
+              <span>Python</span>
+              <span>Tailwind CSS</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://www.nexoinvesting.com/" class="btn" target="_blank" rel="noopener">Ver Projeto ↗</a>
+              <span class="btn btn-ghost btn-disabled">Privado</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contato">
+      <h2>Contato</h2>
+      <div class="fade-up">
+        <p class="availability"><span class="dot"></span> Disponível para novas oportunidades</p>
+        <p>Quer conversar sobre um projeto ou oportunidade? Me manda uma mensagem.</p>
+        <a href="mailto:luancenci2017@gmail.com" class="email-link">luancenci2017@gmail.com ↗</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Luan Mateus Cenci Alchieri · 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
